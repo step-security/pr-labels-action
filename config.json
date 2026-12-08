@@ -1,0 +1,17 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "reimplemented",
+  "action_type": "node",
+  "upstream": {
+    "repository": "joerick/pr-labels-action",
+    "synced_tag": "v1.0.9",
+    "synced_commit": "0543b277721e852d821c6738d449f2f4dea03d5f",
+    "archived": false
+  },
+  "build": {
+    "package_manager": "npm@11.19.1",
+    "node_version": "24",
+    "script": "bundle"
+  }
+}
